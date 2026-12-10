@@ -92,8 +92,6 @@ A full-stack e-commerce/catalog platform for eco-friendly products with an **AI-
 **v1 · Original (2025) — Java + Spark Framework**
 > Academic version selected among the semester's best projects. Classic MVC architecture with Controller → Service → DAO layers, direct PostgreSQL via JDBC, manual XSS input sanitization, BCrypt session auth, JUnit 5 + Mockito tests, Docker deploy on Render.
 
-`Java` `Spark Framework` `PostgreSQL` `JDBC` `BCrypt` `JUnit 5` `Mockito` `Docker`
-
 **v2 · Refactor (2026) — Next.js 15 + TypeScript**
 > Full solo rewrite with a modern stack. App Router, two-layer cache (Redis + Map stale-while-revalidate), typed Prisma ORM, stateless JWT with centralized middleware and Zod validation on every route.
 
@@ -102,8 +100,6 @@ A full-stack e-commerce/catalog platform for eco-friendly products with an **AI-
 - Two-layer cache: **Redis** (server) + `Map` stale-while-revalidate (client)
 - Role-based access control: `ADMIN`, `CLIENTE`, `MARCA`
 - CI/CD with GitHub Actions + GitHub Container Registry (lint, type-check, build, deploy via SSH)
-
-`Next.js 15` `TypeScript 5` `Prisma 7` `PostgreSQL` `Redis 4` `JWT / jose` `Zod 3` `React 19` `Tailwind CSS 4` `Azure Custom Vision` `Gemini 2.0 Flash` `Docker` `GitHub Actions`
 
 **v3 · SDD Refactor (2026 – in progress)**
 > Refactoring the project with **Specification-Driven Development**: specifications guide planning, implementation and validation of every change, and also organize how the two AI integrations are maintained.

@@ -92,8 +92,6 @@ Plataforma full-stack de e-commerce/catálogo de produtos sustentáveis com um *
 **v1 · Original (2025) — Java + Spark Framework**
 > Versão acadêmica selecionada entre os melhores trabalhos do semestre. Arquitetura MVC clássica com camadas Controller → Service → DAO, PostgreSQL direto via JDBC, sanitização manual de entradas contra XSS, autenticação por sessão com BCrypt, testes com JUnit 5 + Mockito e deploy com Docker no Render.
 
-`Java` `Spark Framework` `PostgreSQL` `JDBC` `BCrypt` `JUnit 5` `Mockito` `Docker`
-
 **v2 · Refatoração (2026) — Next.js 15 + TypeScript**
 > Reescrita completa e solo com uma stack moderna. App Router, cache em duas camadas (Redis + Map com stale-while-revalidate), Prisma ORM tipado, JWT stateless com middleware centralizado e validação com Zod em todas as rotas.
 
@@ -102,8 +100,6 @@ Plataforma full-stack de e-commerce/catálogo de produtos sustentáveis com um *
 - Cache em duas camadas: **Redis** (servidor) + `Map` com stale-while-revalidate (cliente)
 - Controle de acesso por perfil: `ADMIN`, `CLIENTE`, `MARCA`
 - CI/CD com GitHub Actions + GitHub Container Registry (lint, type-check, build, deploy via SSH)
-
-`Next.js 15` `TypeScript 5` `Prisma 7` `PostgreSQL` `Redis 4` `JWT / jose` `Zod 3` `React 19` `Tailwind CSS 4` `Azure Custom Vision` `Gemini 2.0 Flash` `Docker` `GitHub Actions`
 
 **v3 · Refatoração com SDD (2026 – em andamento)**
 > Refatorando o projeto com **Specification-Driven Development**: as especificações guiam o planejamento, a implementação e a validação de cada mudança, e também organizam a manutenção das duas integrações de IA.

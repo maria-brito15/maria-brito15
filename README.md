@@ -13,7 +13,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-6e40c9?style=flat-square&logo=vercel&logoColor=white)](https://mariabdev.netlify.app)
 [![Profile Views](https://komarev.com/ghpvc/?username=maria-brito15&color=6e40c9&style=flat-square&label=profile+views)](https://github.com/maria-brito15)
 
-🌐 **Other versions:** [Português](README_pt.md)
+🌐 **Other versions:** [Português](README.pt-BR.md)
 
 </div>
 

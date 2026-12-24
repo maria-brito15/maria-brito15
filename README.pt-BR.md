@@ -10,7 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-eduarda-p-brito-a18064358/)
 [![GitHub](https://img.shields.io/badge/GitHub-171515?style=flat-square&logo=github&logoColor=white)](https://github.com/maria-brito15)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-6e40c9?style=flat-square&logo=vercel&logoColor=white)](https://mariabdev.netlify.app)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-6e40c9?style=flat-square&logo=vercel&logoColor=white)](https://dudabrito.netlify.app)
 [![Visualizações do perfil](https://komarev.com/ghpvc/?username=maria-brito15&color=6e40c9&style=flat-square&label=visualiza%C3%A7%C3%B5es)](https://github.com/maria-brito15)
 
 🌐 **Outras versões:** [English](README.md)
